@@ -2,8 +2,6 @@
 
 <p align="center"><img src="assets/banner-semana-5.svg" alt="Semana 5: Selección y codificación de datos" width="100%"></p>
 
-Esta semana la estudié por mi cuenta, así que escribo estos apuntes como si me los explicara a mí mismo. La idea es que, si los releo dentro de un mes, me acuerde de todo sin abrir el libro.
-
 > [!NOTE]
 > **Mi mapa de la semana.** Todo gira alrededor de dos preguntas:
 >
